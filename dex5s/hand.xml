@@ -1,0 +1,122 @@
+<mujoco model="unitree_dex5s_right">
+  <compiler angle="radian" autolimits="true" balanceinertia="true" />
+  <worldbody>
+    <body name="right_palm_link">
+      <inertial pos="0.00696745 0.05533136 -0.0019307" mass="0.16610693" fullinertia="0.00011803 5.527E-05 0.00015585 -1.285E-05 4.3E-07 8.2E-07" />
+      <body name="right_thumb_pitch_link" pos="0.02120186975 0.03507660464 0" quat="0.9958049171 0 0 -0.09150173296">
+        <inertial pos="-0.001000 -0.022000 -0.000089" mass="0.02009503" fullinertia="0.00000234 8.8e-7 0.00000222 2e-8 -1e-8 7e-8" />
+        <joint name="right_thumb_pitch_joint" axis="0 1 0" range="-1.57 0" actuatorfrcrange="-1.5 1.5" />
+        <body name="right_thumb_roll_link" pos="-0.008 -0.01 0">
+          <inertial pos="0.016967 0.003931 0.001052" mass="0.01743225" fullinertia="0.000001 0.00000192 0.00000178 2.9e-7 -3e-8 -2e-8" />
+          <joint name="right_thumb_roll_joint" axis="-1 0 0" range="-1.57 0.13" actuatorfrcrange="-1.5 1.5" />
+          <body name="right_thumb_yaw1_link" pos="0.02895 0.0024159 -0.0078844">
+            <inertial pos="0.000881 0.010089 0.007203" mass="0.02393246" fullinertia="0.00000298 0.00000124 0.00000318 -1.8e-7 -2e-8 -1.3e-7" />
+            <joint name="right_thumb_yaw1_joint" axis="0 0 -1" range="-0.175 1.57" actuatorfrcrange="-1.5 1.5" />
+            <body name="right_thumb_yaw2_link" pos="-0.0019821 0.030904 0.0016697">
+              <inertial pos="0.001363 0.008785 0.007218" mass="0.0161832" fullinertia="0.00000147 6.8e-7 0.00000146 -9e-8 -2e-8 -5e-8" />
+              <joint name="right_thumb_yaw2_joint" axis="0 0 -1" range="-1.62 0.07" actuatorfrcrange="-0.8 0.8" />
+              <body name="right_thumb_yaw3_link" pos="0 0.026753 0.0016023">
+                <inertial pos="0.001580 0.008275 0.006994" mass="0.01684498" fullinertia="0.00000138 6.5e-7 0.00000142 -1.2e-7 -3e-8 -5e-8" />
+                <joint name="right_thumb_yaw3_joint" axis="0 0 -1" range="-1.62 0.07" actuatorfrcrange="-0.8 0.8" />
+                <site name="right_thumb_yaw3_reference_site" pos="0 0 0.0075" />
+                <site name="right_thumb_tip_reference_site" pos="0 0.02639 0.00874" />
+              </body>
+              <site name="right_thumb_yaw2_reference_site" pos="0 0 0.0075" />
+            </body>
+            <site name="right_thumb_yaw1_reference_site" pos="0 0 0.0075" />
+          </body>
+          <site name="right_thumb_roll_reference_site" pos="0.00825 0 0" />
+        </body>
+      </body>
+      <body name="right_index-finger_roll1_link" pos="0.03579001732 0.07675116448 -5.000255929e-05" quat="0.9983916706 0 0 -0.05669278756">
+        <inertial pos="-0.008195 0.010409 -0.001819" mass="0.00583422" fullinertia="3.9e-7 3.8e-7 4.4e-7 0 0 0" />
+        <joint name="right_index-finger_roll1_joint" axis="1 0 0" range="-0.05 1.71" actuatorfrcrange="-1.5 1.5" />
+        <body name="right_index-finger_yaw_link" pos="-0.008 0.01715 -0.00765">
+          <inertial pos="0.000027 0.008924 0.006036" mass="0.0170698" fullinertia="0.00000155 7.1e-7 0.00000157 1e-8 0 4e-8" />
+          <joint name="right_index-finger_yaw_joint" axis="0 0 -1" range="-0.35 0.35" actuatorfrcrange="-0.8 0.8" />
+          <body name="right_index-finger_roll2_link" pos="-0.00795 0.02680000037 0.009249998924">
+            <inertial pos="0.007218 0.008785 -0.001363" mass="0.0161832" fullinertia="0.00000146 6.8e-7 0.00000147 -5e-8 2e-8 9e-8" />
+            <joint name="right_index-finger_roll2_joint" axis="-1 0 0" range="-1.62 0.07" actuatorfrcrange="-0.8 0.8" />
+            <body name="right_index-finger_roll3_link" pos="0.0002 0.0268 0">
+              <inertial pos="0.006994 0.008275 -0.001580" mass="0.01684498" fullinertia="0.00000142 6.5e-7 0.00000138 -5e-8 3e-8 1.2e-7" />
+              <joint name="right_index-finger_roll3_joint" axis="-1 0 0" range="-1.62 0.07" actuatorfrcrange="-0.8 0.8" />
+              <site name="right_index-finger_roll3_reference_site" pos="0.0075 0 0" />
+              <site name="right_index-finger_tip_reference_site" pos="0.00776 0.02682 0" />
+            </body>
+            <site name="right_index-finger_roll2_reference_site" pos="0.0075 0 0" />
+          </body>
+          <site name="right_index-finger_yaw_reference_site" pos="0 0 0.0075" />
+        </body>
+        <site name="right_index-finger_roll1_reference_site" pos="-0.008 0 0" />
+      </body>
+      <body name="right_middle-finger_roll1_link" pos="0.01642398767 0.09018000742 -5.000455661e-05" quat="0.9999619231 0 0 -0.008726535498">
+        <inertial pos="-0.008195 0.010409 -0.001819" mass="0.00583422" fullinertia="3.9e-7 3.8e-7 4.4e-7 0 0 0" />
+        <joint name="right_middle-finger_roll1_joint" axis="1 0 0" range="-0.05 1.71" actuatorfrcrange="-1.5 1.5" />
+        <body name="right_middle-finger_yaw_link" pos="-0.008 0.01714999969 -0.007650000684">
+          <inertial pos="0.000027 0.008924 0.007000" mass="0.0170698" fullinertia="0.00000155 7.1e-7 0.00000157 1e-8 0 4e-8" />
+          <joint name="right_middle-finger_yaw_joint" axis="0 0 -0.999999999999999" range="-0.35 0.35" actuatorfrcrange="-0.8 0.8" />
+          <body name="right_middle-finger_roll2_link" pos="-0.00795 0.02680000037 0.00924999893">
+            <inertial pos="0.007218 0.008785 -0.001363" mass="0.0161832" fullinertia="0.00000146 6.8e-7 0.00000147 -5e-8 2e-8 9e-8" />
+            <joint name="right_middle-finger_roll2_joint" axis="-1 0 0" range="-1.62 0.07" actuatorfrcrange="-0.8 0.8" />
+            <body name="right_middle-finger_roll3_link" pos="0.0002 0.0268 0">
+              <inertial pos="0.006994 0.008275 -0.001580" mass="0.01684498" fullinertia="0.00000142 6.5e-7 0.00000138 -5e-8 3e-8 1.2e-7" />
+              <joint name="right_middle-finger_roll3_joint" axis="-1 0 0" range="-1.62 0.07" actuatorfrcrange="-0.8 0.8" />
+              <site name="right_middle-finger_roll3_reference_site" pos="0.0075 0 0" />
+              <site name="right_middle-finger_tip_reference_site" pos="0.00776 0.02682 0" />
+            </body>
+            <site name="right_middle-finger_roll2_reference_site" pos="0.0075 0 0" />
+          </body>
+          <site name="right_middle-finger_yaw_reference_site" pos="0 0 0.0075" />
+        </body>
+        <site name="right_middle-finger_roll1_reference_site" pos="-0.008 0 0" />
+      </body>
+      <body name="right_ring-finger_roll1_link" pos="-0.003877607 0.08246026872 -5.000460455e-05" quat="0.9992290362 0 0 0.03925981576">
+        <inertial pos="-0.008195 0.010409 -0.001819" mass="0.00583422" fullinertia="3.9e-7 3.8e-7 4.4e-7 0 0 0" />
+        <joint name="right_ring-finger_roll1_joint" axis="1 0 0" range="-0.05 1.71" actuatorfrcrange="-1.5 1.5" />
+        <body name="right_ring-finger_yaw_link" pos="-0.008 0.01714999969 -0.007650000686">
+          <inertial pos="0.000027 0.008924 0.006036" mass="0.0170698" fullinertia="0.00000155 7.1e-7 0.00000157 1e-8 0 4e-8" />
+          <joint name="right_ring-finger_yaw_joint" axis="0 0 -0.999999999999999" range="-0.35 0.35" actuatorfrcrange="-0.8 0.8" />
+          <body name="right_ring-finger_roll2_link" pos="-0.00795 0.02680000037 0.009249998927">
+            <inertial pos="0.007218 0.008785 -0.001363" mass="0.0161832" fullinertia="0.00000146 6.8e-7 0.00000147 -5e-8 2e-8 9e-8" />
+            <joint name="right_ring-finger_roll2_joint" axis="-1 0 0" range="-1.62 0.07" actuatorfrcrange="-0.8 0.8" />
+            <body name="right_ring-finger_roll3_link" pos="0.0002 0.0268 0">
+              <inertial pos="0.006994 0.008275 -0.001580" mass="0.01684498" fullinertia="0.00000142 6.5e-7 0.00000138 -5e-8 3e-8 1.2e-7" />
+              <joint name="right_ring-finger_roll3_joint" axis="-1 0 0" range="-1.62 0.07" actuatorfrcrange="-0.8 0.8" />
+              <site name="right_ring-finger_roll3_reference_site" pos="0.0075 0 0" />
+              <site name="right_ring-finger_tip_reference_site" pos="0.00776 0.02682 0" />
+            </body>
+            <site name="right_ring-finger_roll2_reference_site" pos="0.0075 0 0" />
+          </body>
+          <site name="right_ring-finger_yaw_reference_site" pos="0 0 0.0075" />
+        </body>
+        <site name="right_ring-finger_roll1_reference_site" pos="-0.008 0 0" />
+      </body>
+      <body name="right_little-finger_pitch_link" pos="-0.01818413098 0.04287367046 0.004499998567" quat="0.939213176 -0.01640054703 -0.3399357926 0.04531323113">
+        <inertial pos="-0.009190 0.005970 0.000744" mass="0.05391627" fullinertia="0.0000128 0.00000458 0.00001266 0.000001 -3.8e-7 2.3e-7" />
+        <joint name="right_little-finger_pitch_joint" axis="0 -1 0" range="-0.43 0" actuatorfrcrange="-0.8 0.8" />
+        <body name="right_little-finger_roll1_link" pos="-0.0043418 0.026899 -0.00016795" quat="0.9391708523 0.05079819452 0.3359048307 0.05045392408">
+          <inertial pos="-0.008195 0.010409 -0.001819" mass="0.00583422" fullinertia="3.9e-7 3.8e-7 4.4e-7 0 0 0" />
+          <joint name="right_little-finger_roll1_joint" axis="-1 0 0" range="-1.71 0.05" actuatorfrcrange="-1.5 1.5" />
+          <body name="right_little-finger_yaw_link" pos="-0.008 0.0171512389 -0.007647221999">
+            <inertial pos="0.000027 0.008924 0.006036" mass="0.0170698" fullinertia="0.00000155 7.1e-7 0.00000157 1e-8 0 4e-8" />
+            <joint name="right_little-finger_yaw_joint" axis="0 0.00016197668772461 -0.999999986881776" range="-0.35 0.35" actuatorfrcrange="-0.8 0.8" />
+            <body name="right_little-finger_roll2_link" pos="-0.00795 0.02679850136 0.009254340854">
+              <inertial pos="0.007218 0.008785 -0.001363" mass="0.0161832" fullinertia="0.00000146 6.8e-7 0.00000147 -5e-8 2e-8 9e-8" />
+              <joint name="right_little-finger_roll2_joint" axis="-1 0 0" range="-1.62 0.07" actuatorfrcrange="-0.8 0.8" />
+              <body name="right_little-finger_roll3_link" pos="0.0002 0.02679999965 0">
+                <inertial pos="0.006994 0.008275 -0.001580" mass="0.01684498" fullinertia="0.00000142 6.5e-7 0.00000138 -5e-8 3e-8 1.2e-7" />
+                <joint name="right_little-finger_roll3_joint" axis="-1 0 0" range="-1.62 0.07" actuatorfrcrange="-0.8 0.8" />
+                <site name="right_little-finger_roll3_reference_site" pos="0.0075 0 0" />
+                <site name="right_little-finger_tip_reference_site" pos="0.00776 0.02682 0" />
+              </body>
+              <site name="right_little-finger_roll2_reference_site" pos="0.0075 0 0" />
+            </body>
+            <site name="right_little-finger_yaw_reference_site" pos="0 -1.01e-06 0.0075" />
+          </body>
+          <site name="right_little-finger_roll1_reference_site" pos="-0.008 0 0" />
+        </body>
+      </body>
+      <site name="right_palm_reference_site" pos="0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>
