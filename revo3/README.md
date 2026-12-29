@@ -2,6 +2,8 @@
 
 A **91-byte** NumPy controller rotates a sphere in a 21-DoF BrainCo Revo3 hand in MuJoCo. Each joint uses one byte for both its resting angle and oscillation phase.
 
+![Revo3 rotating a sphere in MuJoCo with the 91-byte controller](demo.gif)
+
 | Controller | Net turns in 20 s | No-contact steps / 10,000 |
 |---|---:|---:|
 | Static (`d.ctrl=.5`) | −0.001 | 26 |
