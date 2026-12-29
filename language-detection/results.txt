@@ -1,0 +1,9 @@
+langid.py
+kaggle_heldout: 2062/2068, Accuracy=99.71%, Macro-F1=99.79%
+cjk_heldout: 300/300, Accuracy=100.00%, Macro-F1=100.00%
+total: 2362/2368, Accuracy=99.75%, Macro-F1=99.82%
+
+langid_min.py
+kaggle_heldout: 2061/2068, Accuracy=99.66%, Macro-F1=99.73%
+cjk_heldout: 300/300, Accuracy=100.00%, Macro-F1=100.00%
+total: 2361/2368, Accuracy=99.70%, Macro-F1=99.77%
